@@ -54,8 +54,8 @@ A modern, beautiful Kanban board application built with Next.js 16, TypeScript, 
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/mootezbh/taskflow
-   cd taskflow
+   git clone https://github.com/mootezbh/taskflow2
+   cd taskflow2
    ```
 
 2. **Install dependencies**
